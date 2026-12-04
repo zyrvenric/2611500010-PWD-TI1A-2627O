@@ -29,4 +29,24 @@ Validasi yang diterapkan meliputi:
 7. Validasi pesan: Pesan wajib diisi dan maksimal 300 karakter.
 
 Setiap data yang tidak memenuhi ketentuan akan menambahkan pesan kesalahan ke dalam larik `$errors`.
-8. 
+8. D5 Mengolah Pilihan Checkbox dan Menyiapkan Nilai Data
+Pada tahap ini dilakukan pengolahan pilihan checkbox topik yang diminati menggunakan PHP.
+
+Data checkbox diterima melalui `$_POST` sebagai larik. Setiap pilihan diperiksa menggunakan `is_array()`, `foreach`, `is_string()`, dan `in_array()`.
+
+Pilihan yang diperbolehkan hanya:
+- HTML
+- CSS
+
+Pilihan yang valid disimpan ke dalam `$minatValid`. PHP juga memastikan pengguna memilih minimal satu topik. Jika tidak ada pilihan yang valid, sistem menampilkan pesan:
+
+`Pilih minimal satu topik yang diminati.`
+
+Selanjutnya, pilihan yang valid digabungkan menjadi satu teks menggunakan `implode(", ", $minatValid)`.
+
+Pengujian:
+- Memilih HTML: berhasil melewati validasi checkbox.
+- Memilih CSS: berhasil melewati validasi checkbox.
+- Tidak memilih checkbox: sistem menampilkan pesan kesalahan minimal satu pilihan.
+
+Hasil pengujian menunjukkan bahwa validasi pilihan checkbox berjalan sesuai ketentuan.
