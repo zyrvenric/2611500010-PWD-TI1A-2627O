@@ -75,4 +75,14 @@ Pada tahap ini, parameter kueri INSERT diikat menggunakan fungsi `mysqli_stmt_bi
 Pada tahap ini, statement INSERT dijalankan menggunakan fungsi `mysqli_stmt_execute()`.
 14. E5 Memeriksa Hasil Eksekusi dan Menutup Statement
 Pada tahap ini, statement ditutup menggunakan fungsi `mysqli_stmt_close()` setelah proses eksekusi dan pemeriksaan hasil selesai.
-15. 
+15. E6 Menguji Penyimpanan Data dan Penanganan Kegagalan INSERT
+Hasil Pengujian:
+1. Apache dan MySQL berhasil dijalankan melalui Laragon.
+2. Halaman aplikasi P12 dapat dibuka melalui browser tanpa error PHP.
+3. Formulir diisi menggunakan data valid dan checkbox HTML serta CSS dipilih.
+4. Setelah formulir dikirim, pesan "Data berhasil disimpan ke database." berhasil ditampilkan.
+5. Record baru berhasil ditambahkan ke tabel `tbl_kontak_611500010` melalui phpMyAdmin.
+6. Kode penanganan kegagalan `mysqli_stmt_execute()` telah diperiksa. Jika eksekusi gagal, aplikasi menyimpan pesan "Data gagal disimpan ke database." ke session beserta nilai masukan sebelumnya.
+7. Pengujian kegagalan INSERT tidak dilakukan dengan merusak struktur database. Penanganannya diperiksa melalui kode.
+
+16. 

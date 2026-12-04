@@ -111,12 +111,78 @@ if (is_array($minatInput)) {
     }
 }
 
+
 // D.5: Validasi topik yang diminati.
 if (count($minatValid) === 0) {
     $errors[] = "Pilih minimal satu topik yang diminati.";
 }
-// D.5: Menggabungkan pilihan minat menjadi satu teks.
-$minat = implode(", ", $minatValid);
+
+// Memproses data hanya jika validasi berhasil.
+if (count($errors) === 0) {
+
+    // D.5: Menggabungkan pilihan minat menjadi satu teks.
+    $minat = implode(", ", $minatValid);
+
+    // E.1: Menyiapkan kueri INSERT.
+    $sqlInsert = "INSERT INTO tbl_kontak_611500010
+                  (nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan)
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
+
+    // E.2: Menyiapkan statement.
+    $stmt = mysqli_prepare($koneksi, $sqlInsert);
+
+    if ($stmt) {
+
+        // E.3: Mengikat nilai ke parameter kueri.
+        mysqli_stmt_bind_param(
+            $stmt,
+            "ssisssss",
+            $nama,
+            $email,
+            $semesterValid,
+            $tanggal,
+            $jenisPesan,
+            $minat,
+            $prodi,
+            $pesan
+        );
+
+        // E.4: Menjalankan kueri INSERT.
+        if (mysqli_stmt_execute($stmt)) {
+            $_SESSION["status_validasi"] =
+                "Data berhasil disimpan ke database.";
+
+            unset($_SESSION["form_errors"]);
+            unset($_SESSION["old_input"]);
+
+        } else {
+            $_SESSION["form_errors"] = [
+                "Data gagal disimpan ke database."
+            ];
+
+            $_SESSION["old_input"] = $oldInput;
+            unset($_SESSION["status_validasi"]);
+        }
+
+        // E.5: Menutup statement.
+        mysqli_stmt_close($stmt);
+
+    } else {
+        $_SESSION["form_errors"] = [
+            "Kueri penyimpanan data gagal disiapkan."
+        ];
+
+        $_SESSION["old_input"] = $oldInput;
+        unset($_SESSION["status_validasi"]);
+    }
+
+} else {
+    // Menyimpan pesan kesalahan validasi.
+    $_SESSION["form_errors"] = $errors;
+    $_SESSION["old_input"] = $oldInput;
+    unset($_SESSION["status_validasi"]);
+}
+
 	// Menyimpan semua data formulir ke dalam satu larik asosiatif di session.
 	$_SESSION["form_data"] = [
 		"nama"         => $nama,
