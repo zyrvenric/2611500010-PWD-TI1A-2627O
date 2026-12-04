@@ -8,3 +8,11 @@ Pemeriksaan:
 - Terdapat pemeriksaan `$_SERVER["REQUEST_METHOD"] === "POST"`.
 - Terdapat larik `$errors = []`.
 - Pemrosesan formulir dilakukan di dalam kondisi POST.
+6. D3 Mengambil dan Menormalisasi Data Formulir
+Pada tahap ini dilakukan pengambilan data teks dari formulir
+menggunakan variabel `$_POST`.
+
+Setiap nilai diperiksa menggunakan fungsi `is_string()`
+untuk memastikan data berbentuk teks. Selanjutnya, fungsi
+`trim()` digunakan untuk menghilangkan spasi di awal dan
+akhir masukan.
