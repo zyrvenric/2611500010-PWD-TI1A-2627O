@@ -50,3 +50,18 @@ Pengujian:
 - Tidak memilih checkbox: sistem menampilkan pesan kesalahan minimal satu pilihan.
 
 Hasil pengujian menunjukkan bahwa validasi pilihan checkbox berjalan sesuai ketentuan.
+9. D6 Menguji Validasi dan Normalisasi Data Formulir
+Pada tahap ini dilakukan pengujian untuk memastikan PHP dapat membedakan data formulir yang valid dan tidak valid.
+
+Hasil Pengujian:
+| No. | Pengujian | Hasil |
+|---|---|---|
+| 1 | Mengirim formulir dengan data valid | Tidak muncul pesan kesalahan validasi. |
+| 2 | Menggunakan email tidak valid (`ricky@`) | Muncul pesan `Alamat email tidak valid.` |
+| 3 | Menggunakan semester di luar rentang (`20`) | Muncul pesan `Semester harus berupa angka 1 sampai 14.` |
+| 4 | Menggunakan tanggal tidak valid (`2026-02-30`) | Muncul pesan `Tanggal kunjungan tidak valid.` |
+| 5 | Tidak memilih jenis pesan | Browser menampilkan pesan `Pilih jenis pesan.` |
+| 6 | Tidak memilih program studi | Browser menampilkan pesan `Pilih program studi.` |
+
+Kesimpulan:
+Pengujian menunjukkan bahwa validasi PHP dapat mendeteksi data yang tidak sesuai aturan. Validasi bawaan browser juga mencegah formulir dikirim ketika pilihan wajib belum diisi. Setelah pengujian selesai, atribut `data-validation="contact"` dikembalikan seperti semula agar validasi JavaScript tetap berjalan.
