@@ -69,4 +69,6 @@ Pengujian menunjukkan bahwa validasi PHP dapat mendeteksi data yang tidak sesuai
 Kueri INSERT telah ditambahkan pada `index.php` untuk menyimpan data formulir ke tabel `tbl_kontak_611500010`.
 11. E2 Menyiapkan Statement Menggunakan mysqli_prepare()
 Pada tahap ini, statement INSERT disiapkan menggunakan fungsi `mysqli_prepare()` pada berkas `index.php`.
-12. 
+12. E3 Mengikat Parameter Menggunakan mysqli_stmt_bind_param()
+Pada tahap ini, parameter kueri INSERT diikat menggunakan fungsi `mysqli_stmt_bind_param()` pada berkas `index.php`.
+13. 
