@@ -2,4 +2,9 @@
 2. B2 memastikan layanan Apache dan MySQL berjalan serta aplikasi P12 dapat diakses melalui localhost
 3. B3 Memeriksa Ketersediaan Basis Data dan Tabel Kontak
 4. D1 Mengaktifkan Session pada Halaman Utama
-5. 
+5. D2 Pengiriman Data Menggunakan POST
+Berkas: index.php
+Pemeriksaan:
+- Terdapat pemeriksaan `$_SERVER["REQUEST_METHOD"] === "POST"`.
+- Terdapat larik `$errors = []`.
+- Pemrosesan formulir dilakukan di dalam kondisi POST.
