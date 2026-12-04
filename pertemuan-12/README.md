@@ -71,4 +71,6 @@ Kueri INSERT telah ditambahkan pada `index.php` untuk menyimpan data formulir ke
 Pada tahap ini, statement INSERT disiapkan menggunakan fungsi `mysqli_prepare()` pada berkas `index.php`.
 12. E3 Mengikat Parameter Menggunakan mysqli_stmt_bind_param()
 Pada tahap ini, parameter kueri INSERT diikat menggunakan fungsi `mysqli_stmt_bind_param()` pada berkas `index.php`.
-13. 
+13. E4 Menjalankan Kueri Menggunakan mysqli_stmt_execute()
+Pada tahap ini, statement INSERT dijalankan menggunakan fungsi `mysqli_stmt_execute()`.
+14. 
