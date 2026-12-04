@@ -65,3 +65,6 @@ Hasil Pengujian:
 
 Kesimpulan:
 Pengujian menunjukkan bahwa validasi PHP dapat mendeteksi data yang tidak sesuai aturan. Validasi bawaan browser juga mencegah formulir dikirim ketika pilihan wajib belum diisi. Setelah pengujian selesai, atribut `data-validation="contact"` dikembalikan seperti semula agar validasi JavaScript tetap berjalan.
+10. E1 Menentukan Kueri INSERT pada Tabel Kontak
+Kueri INSERT telah ditambahkan pada `index.php` untuk menyimpan data formulir ke tabel `tbl_kontak_611500010`.
+11. 
