@@ -73,4 +73,6 @@ Pada tahap ini, statement INSERT disiapkan menggunakan fungsi `mysqli_prepare()`
 Pada tahap ini, parameter kueri INSERT diikat menggunakan fungsi `mysqli_stmt_bind_param()` pada berkas `index.php`.
 13. E4 Menjalankan Kueri Menggunakan mysqli_stmt_execute()
 Pada tahap ini, statement INSERT dijalankan menggunakan fungsi `mysqli_stmt_execute()`.
-14. 
+14. E5 Memeriksa Hasil Eksekusi dan Menutup Statement
+Pada tahap ini, statement ditutup menggunakan fungsi `mysqli_stmt_close()` setelah proses eksekusi dan pemeriksaan hasil selesai.
+15. 
