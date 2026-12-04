@@ -16,3 +16,17 @@ Setiap nilai diperiksa menggunakan fungsi `is_string()`
 untuk memastikan data berbentuk teks. Selanjutnya, fungsi
 `trim()` digunakan untuk menghilangkan spasi di awal dan
 akhir masukan.
+7. D4 Menerapkan Validasi Sisi Peladen
+Pada tahap ini dilakukan validasi sisi peladen menggunakan PHP untuk memastikan data formulir memenuhi ketentuan sebelum digunakan dalam proses penyimpanan.
+
+Validasi yang diterapkan meliputi:
+1. Validasi nama: Nama harus memiliki panjang 3 sampai 50 karakter.
+2. Validasi email: Memeriksa format alamat email menggunakan `filter_var()` dengan `FILTER_VALIDATE_EMAIL`.
+3. Validasi semester: Semester harus berupa bilangan bulat dalam rentang 1 sampai 14.
+4. Validasi tanggal: Memeriksa format tanggal `YYYY-MM-DD` dan memastikan tanggal benar-benar valid menggunakan `checkdate()`.
+5. Validasi jenis pesan: Jenis pesan hanya menerima pilihan `pertanyaan` atau `saran`.
+6. Validasi program studi: Program studi hanya menerima pilihan `SI` atau `TI`.
+7. Validasi pesan: Pesan wajib diisi dan maksimal 300 karakter.
+
+Setiap data yang tidak memenuhi ketentuan akan menambahkan pesan kesalahan ke dalam larik `$errors`.
+8. 

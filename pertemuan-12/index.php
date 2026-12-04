@@ -1,17 +1,20 @@
 <?php
 #kode setelah
 session_start();
-
 require_once("fungsi.php"); #Penggunaan require_once() memastikan berkas tersebut tersedia dan tidak dimuat berulang kali.
 require_once("koneksi.php");
+
 // P11: Mengambil data kontak dari basis data menggunakan operasi READ.
 $sql = "SELECT * FROM tbl_kontak_611500010";
+
 // P11: Menjalankan kueri SELECT menggunakan MySQLi.
 $hasil = mysqli_query($koneksi, $sql);
+
 // P11: Memeriksa keberhasilan kueri SELECT.
 if (!$hasil) {
     die("Kueri SELECT gagal dijalankan.");
 }
+
 // P11: Mengambil hasil kueri sebagai larik asosiatif.
 $dataKontak = [];
 
@@ -19,21 +22,87 @@ while ($baris = mysqli_fetch_assoc($hasil)) {
     $dataKontak[] = $baris;
 }
 
-// P9: Memproses data formulir dan menyimpannya ke dalam session.
-if ($_SERVER["REQUEST_METHOD"] === "POST") {
-	$nama = trim((string) ($_POST["nama"] ?? ""));
-	$email = trim((string) ($_POST["email"] ?? ""));
-	$semesterForm = trim((string) ($_POST["semester"] ?? ""));
-	$tanggal = trim((string) ($_POST["tanggal"] ?? ""));
-	$jenisPesan = trim((string) ($_POST["jenis_pesan"] ?? ""));
-	$minat = $_POST["minat"] ?? [];
-	$prodi = trim((string) ($_POST["prodi"] ?? ""));
-	$pesan = trim((string) ($_POST["pesan"] ?? ""));
+// P12: Mengambil dan memvalidasi data formulir.
+$errors = [];
 
-	// Checkbox dapat mengirimkan lebih dari satu nilai.
-	if (!is_array($minat)) {
-		$minat = [];
+// P12: Memproses data formulir.
+if ($_SERVER["REQUEST_METHOD"] === "POST") {
+
+    // D.3: Mengambil dan menormalisasi data teks dari formulir.
+    $nama = is_string($_POST["nama"] ?? null)
+        ? trim($_POST["nama"])
+        : "";
+
+    $email = is_string($_POST["email"] ?? null)
+        ? trim($_POST["email"])
+        : "";
+
+    $semesterForm = is_string($_POST["semester"] ?? null)
+        ? trim($_POST["semester"])
+        : "";
+
+    $tanggal = is_string($_POST["tanggal"] ?? null)
+        ? trim($_POST["tanggal"])
+        : "";
+
+    $jenisPesan = is_string($_POST["jenis_pesan"] ?? null)
+        ? trim($_POST["jenis_pesan"])
+        : "";
+
+    $prodi = is_string($_POST["prodi"] ?? null)
+        ? trim($_POST["prodi"])
+        : "";
+
+    $pesan = is_string($_POST["pesan"] ?? null)
+        ? trim($_POST["pesan"])
+        : "";
+	// D.4: Validasi nama.
+	if (strlen($nama) < 3 || strlen($nama) > 50) {
+    	$errors[] = "Nama harus diisi 3 sampai 50 karakter.";
 	}
+	// D.4: Validasi email.
+	if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    	$errors[] = "Alamat email tidak valid.";
+	}
+	// D.4: Validasi semester.
+	$semesterValid = filter_var($semesterForm, FILTER_VALIDATE_INT);
+
+	if ($semesterValid === false || $semesterValid < 1 || $semesterValid > 14) {
+    	$errors[] = "Semester harus berupa angka 1 sampai 14.";
+	}
+	// D.4: Validasi tanggal.
+	$tanggalValid = false;
+
+	if (preg_match('/^\d{4}-\d{2}-\d{2}$/', $tanggal)) {
+    	$bagianTanggal = explode("-", $tanggal);
+
+    	$tanggalValid = checkdate(
+        	(int) $bagianTanggal[1],
+        	(int) $bagianTanggal[2],
+       	 (int) $bagianTanggal[0]
+    	);
+	}
+
+	if (!$tanggalValid) {
+    	$errors[] = "Tanggal kunjungan tidak valid.";
+	}
+	// D.4: Validasi jenis pesan.
+	if (!in_array($jenisPesan, ["pertanyaan", "saran"], true)) {
+    	$errors[] = "Jenis pesan tidak valid.";
+	}
+	// D.4: Validasi program studi.
+	if (!in_array($prodi, ["SI", "TI"], true)) {
+    	$errors[] = "Program studi tidak valid.";
+	}
+	// D.4: Validasi pesan.
+	if ($pesan === "" || strlen($pesan) > 300) {
+    	$errors[] = "Pesan harus diisi dan maksimal 300 karakter.";
+	}
+
+    // Checkbox dapat mengirimkan lebih dari satu nilai.
+    if (!is_array($minat)) {
+        $minat = [];
+    }
 
 	// Menyimpan semua data formulir ke dalam satu larik asosiatif di session.
 	$_SESSION["form_data"] = [
