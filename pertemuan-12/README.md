@@ -85,4 +85,10 @@ Hasil Pengujian:
 6. Kode penanganan kegagalan `mysqli_stmt_execute()` telah diperiksa. Jika eksekusi gagal, aplikasi menyimpan pesan "Data gagal disimpan ke database." ke session beserta nilai masukan sebelumnya.
 7. Pengujian kegagalan INSERT tidak dilakukan dengan merusak struktur database. Penanganannya diperiksa melalui kode.
 
-16. 
+16. F6 Pengujian PRG, Flash Message, dan Old Input
+- Pengiriman form berhasil dan menampilkan pesan sukses.
+- Data berhasil tersimpan pada tabel `tbl_kontak_611500010`.
+- Reload halaman tidak mengirim ulang data dan jumlah record tetap sama.
+- Pengujian validasi PHP menampilkan pesan kesalahan ketika Nama tidak valid.
+- Old input berhasil mempertahankan data yang telah diisi pada form.
+- Atribut `data-validation` dikembalikan menjadi `contact` setelah pengujian.
