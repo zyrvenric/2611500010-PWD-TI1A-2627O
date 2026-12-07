@@ -274,6 +274,22 @@ $errors = $_SESSION["form_errors"] ?? [];
 $statusValidasi = $_SESSION["status_validasi"] ?? "";
 $oldInput = $_SESSION["old_input"] ?? [];
 
+// P12: Menghapus data sementara dari session.
+unset($_SESSION["form_errors"]);
+unset($_SESSION["status_validasi"]);
+unset($_SESSION["old_input"]);
+
+// P13: Menentukan mode formulir dan status record.
+$modeEdit = isset($_GET["id"]);
+$recordDitemukan = ($dataEdit !== null);
+
+// Menentukan sumber nilai awal formulir.
+$nilaiForm = $recordDitemukan ? $dataEdit : $oldInput;
+// Mengubah data minat dari database menjadi larik.
+$minatForm = $recordDitemukan
+    ? array_map("trim", explode(",", $dataEdit["minat"]))
+    : ($oldInput["minat"] ?? []);
+
 // Menghapus data sementara agar hanya ditampilkan satu kali.
 unset($_SESSION["form_errors"]);
 unset($_SESSION["status_validasi"]);

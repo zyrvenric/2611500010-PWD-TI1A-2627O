@@ -117,29 +117,42 @@ Aplikasi berhasil mengambil satu record berdasarkan primary key menggunakan MySQ
 **Catatan kendala:** [Tidak ada.]
 
 ## G.1 Penentuan Sumber Nilai Formulir
-
 **Variabel yang digunakan:**
-
 | Variabel | Fungsi |
 | --- | --- |
 | `$modeEdit` | Menentukan apakah URL memuat parameter `id` |
 | `$recordDitemukan` | Menentukan apakah record berhasil diperoleh melalui SELECT |
 | `$nilaiForm` | Menentukan sumber nilai awal formulir |
 | `$oldInput` | Mempertahankan masukan sebelumnya pada formulir tambah |
-
 **Hasil pemeriksaan kode:**
-
 - Kode pengambilan `$oldInput` dari session: Tetap tersedia
 - Deklarasi `$modeEdit`: Sesuai
 - Deklarasi `$recordDitemukan`: Sesuai
 - Penentuan `$nilaiForm`: Sesuai
-
 **Catatan hasil pemeriksaan:**
-
 Kode penentuan sumber nilai formulir telah ditambahkan setelah proses pengambilan data session. Pada mode edit, `$nilaiForm` menggunakan `$dataEdit` jika record ditemukan. Pada kondisi lainnya, `$nilaiForm` menggunakan `$oldInput`.
-
 **Status pemeriksaan:** Sesuai
-
 **Catatan kendala:**
-
 Tidak ada.
+
+## G. 2 Pengolahan Data Minat untuk Checkbox
+**Kode pengolahan:**
+```php
+$minatForm = $recordDitemukan
+? array_map("trim", explode(",", $dataEdit["minat"]))
+: ($oldInput["minat"] ?? []);
+```
+**Hasil pemeriksaan kode:**
+- Sumber data mode edit: `$dataEdit["minat"]`
+- Pemisah data: koma (`,`)
+- Fungsi pemisah teks: `explode()`
+- Fungsi penghapus spasi: `array_map("trim", ...)`
+- Sumber data mode tambah: `$oldInput["minat"]`
+**Contoh perubahan data:**
+Data teks: `HTML, CSS`
+Hasil larik: `["HTML", "CSS"]`
+**Catatan hasil pemeriksaan:**
+Deklarasi $minatForm telah ditambahkan tepat setelah deklarasi $nilaiForm. Data minat dari record diubah menjadi larik menggunakan explode() dan array_map("trim", ...). Jika record tidak ditemukan, sumber data menggunakan $oldInput["minat"] atau larik kosong jika tidak tersedia.
+**Status pemeriksaan:** [Sesuai]
+**Catatan kendala:**
+[Tidak ada.]
