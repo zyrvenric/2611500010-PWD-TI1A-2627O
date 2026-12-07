@@ -156,3 +156,24 @@ Deklarasi $minatForm telah ditambahkan tepat setelah deklarasi $nilaiForm. Data 
 **Status pemeriksaan:** [Sesuai]
 **Catatan kendala:**
 [Tidak ada.]
+
+## G.3 Penerapan Nilai Awal pada Input dan Textarea
+**Elemen formulir yang diperbarui:**
+| Elemen | Sumber nilai | Pengamanan keluaran |
+|---|---|---|
+| Nama | `$nilaiForm["nama"]` | `bersihkan()` |
+| Email | `$nilaiForm["email"]` | `bersihkan()` |
+| Semester | `$nilaiForm["semester"]` | `bersihkan()` |
+| Tanggal | `$nilaiForm["tanggal"]` | `bersihkan()` |
+| Pesan | `$nilaiForm["pesan"]` | `bersihkan()` |
+**Hasil pemeriksaan kode:**
+- Input nama: Sesuai
+- Input email: Sesuai
+- Input semester: Sesuai
+- Input tanggal: Sesuai
+- Textarea pesan: Sesuai
+**Catatan hasil pemeriksaan:**
+Kelima elemen formulir telah menggunakan `$nilaiForm` sebagai sumber nilai dan tetap menggunakan `bersihkan()` sebelum nilai ditampilkan ke HTML. Nilai textarea ditampilkan di antara tag pembuka dan penutup.
+**Status pemeriksaan:** Sesuai
+**Catatan kendala:**
+Tidak ada.
