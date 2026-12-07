@@ -482,6 +482,7 @@ $teknologiWeb = ["HTML", "CSS", "JavaScript", "PHP", "MySQL"];
                             <p><strong>Topik yang Diminati:</strong> <?= bersihkan($data["minat"]); ?></p>
                             <p><strong>Program Studi:</strong> <?= bersihkan($data["prodi"]); ?></p>
                             <p><strong>Pesan:</strong> <?= nl2br(bersihkan($data["pesan"])); ?></p>
+                            <p><a href="index.php?id=<?= bersihkan($data["id"]); ?>#contact">Edit</a></p>
                         </section>
                     <?php endforeach; ?>
                 <?php else: ?>

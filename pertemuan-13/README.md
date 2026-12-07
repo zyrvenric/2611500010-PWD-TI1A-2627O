@@ -53,3 +53,17 @@ Hasil pemeriksaan:
 - Primary key dan AUTO_INCREMENT sesuai: Ya
 - Record kontak tersedia: Ya
 Catatan: [Tidak ada kendala.]
+
+## D.3 Pengujian Tautan Edit dan Pengiriman Primary Key
+**Hasil pemeriksaan tautan Edit:**
+
+| ID Record | Tautan Edit | Parameter ID pada URL | Hasil |
+|---|---|---|---|
+| 1 | Dipilih | `id=1` | Sesuai |
+
+**Contoh URL yang dihasilkan:**
+- Record ID 1: `index.php?id=1#contact`
+**Catatan hasil pengujian:**
+Tautan Edit berhasil mengirimkan primary key record melalui parameter GET. URL menampilkan `id=1#contact` sesuai dengan ID record yang dipilih. Tampilan halaman diarahkan ke bagian formulir Kontak.
+**Status pengujian:** Berhasil
+**Catatan kendala:** Tidak ada.
