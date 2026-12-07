@@ -463,7 +463,10 @@ $teknologiWeb = ["HTML", "CSS", "JavaScript", "PHP", "MySQL"];
                 <a target="_blank" href="https://github.com/<?= bersihkan(PROFIL_GITHUB); ?>">profil GitHub saya</a>.
             </p>
 
-            <form id="contactForm" class="js-contact-form" data-validation="contact" action="index.php" method="post" novalidate>
+            <form id="contactForm" class="js-contact-form <?= $modeEdit ? 'form-edit' : 'form-tambah' ?>"
+                <?= !$modeEdit ? 'data-validation="contact"' : '' ?>
+                action="index.php" method="post" novalidate
+                <?= $modeEdit ? 'onsubmit="return false;"' : '' ?>>
 
                 <?php if ($statusValidasi !== ""): ?>
                     <p class="form-feedback-success" role="status">
@@ -531,8 +534,17 @@ $teknologiWeb = ["HTML", "CSS", "JavaScript", "PHP", "MySQL"];
                     <textarea class="input-form" id="pesan" name="pesan" maxlength="300" placeholder="Tulis pesan Anda" required><?= bersihkan($nilaiForm["pesan"] ?? ""); ?></textarea>
                 </div>
 
-                <button type="submit">Kirim</button>
-                <button type="reset">Batal</button>
+                <?php if ($modeEdit): ?>
+    <p>
+        Formulir edit sedang dalam tahap penyajian data.
+        Penyimpanan perubahan akan diterapkan pada P14.
+    </p>
+<?php else: ?>
+    <button type="submit">Kirim</button>
+    <button type="reset">Batal</button>
+<?php endif; ?>
+
+<p class="form-feedback" data-form-feedback aria-live="polite"></p>
                 <p class="form-feedback" data-form-feedback aria-live="polite"></p>
             </form>
 

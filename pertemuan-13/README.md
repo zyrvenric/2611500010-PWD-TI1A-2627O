@@ -200,3 +200,17 @@ Tidak ada.
 **Status pengujian:** [Berhasil]
 **Catatan kendala:**
 [Tidak ada.]
+
+## G.5 Pengujian Mode Formulir Tambah dan Edit
+
+| Mode formulir | Hasil pengujian |
+|---|---|
+| Formulir tambah | Tombol Kirim dan Batal ditampilkan |
+| Formulir edit | Tombol Kirim dan Batal disembunyikan |
+| Formulir edit | Pesan bahwa penyimpanan perubahan diterapkan pada P14 ditampilkan |
+
+**Status pengujian:** Berhasil
+
+**Catatan kendala:**
+
+Tidak ada.
