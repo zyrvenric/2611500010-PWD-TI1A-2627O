@@ -67,3 +67,19 @@ Catatan: [Tidak ada kendala.]
 Tautan Edit berhasil mengirimkan primary key record melalui parameter GET. URL menampilkan `id=1#contact` sesuai dengan ID record yang dipilih. Tampilan halaman diarahkan ke bagian formulir Kontak.
 **Status pengujian:** Berhasil
 **Catatan kendala:** Tidak ada.
+
+## E.4 Pengujian Penerimaan dan Validasi Primary Key melalui GET
+**Hasil pengujian:**
+| Parameter ID | Kondisi yang Diuji | Hasil Aktual |
+| ------------ | ------------------------ | ------------------------ |
+| `1` | Bilangan bulat positif | [Lolos validasi] |
+| `abc` | Bukan bilangan bulat | [Ditolak] |
+| `0` | Di bawah batas minimal 1 | [Ditolak] |
+**Contoh URL yang diuji:**
+- ID valid: `index.php?id=1#contact`
+- ID tidak valid: `index.php?id=abc#contact`
+- ID tidak valid: `index.php?id=0#contact`
+**Catatan hasil pengujian:**
+Berdasarkan hasil pengujian, ID valid 1 tidak menghasilkan pesan kesalahan validasi. Sementara itu, nilai abc dan 0 ditolak dan aplikasi menampilkan pesan ID data tidak valid.
+**Status pengujian:** [Berhasil]
+**Catatan kendala:** [Tidak ada.]
