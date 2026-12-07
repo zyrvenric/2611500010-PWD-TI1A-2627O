@@ -177,3 +177,26 @@ Kelima elemen formulir telah menggunakan `$nilaiForm` sebagai sumber nilai dan t
 **Status pemeriksaan:** Sesuai
 **Catatan kendala:**
 Tidak ada.
+
+## G.4 Pengujian Prefill Radio, Checkbox, dan Select
+**Data pilihan pada record yang diuji:**
+- ID record: [Isi ID record]
+- Jenis pesan: [Pertanyaan/Saran]
+- Minat: [HTML/CSS atau pilihan aktual]
+- Program studi: [Sistem Informasi/Teknik Informatika]
+**Hasil pemeriksaan formulir edit:**
+| Elemen | Data pada record | Hasil tampilan |
+|---|---|---|
+| Radio jenis pesan | [Nilai record] | [Sesuai] |
+| Checkbox HTML | [Dipilih] | [Sesuai] |
+| Checkbox CSS | [Dipilih] | [Sesuai] |
+| Select program studi | [Nilai record] | [Sesuai] |
+**Pemeriksaan formulir tambah:**
+- Radio jenis pesan: [Sesuai]
+- Checkbox minat: [Sesuai]
+- Select program studi: [Sesuai]
+**Catatan hasil pengujian:**
+[Tuliskan hasil aktual pengujian.]
+**Status pengujian:** [Berhasil]
+**Catatan kendala:**
+[Tidak ada.]
