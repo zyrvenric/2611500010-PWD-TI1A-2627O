@@ -83,3 +83,63 @@ Tautan Edit berhasil mengirimkan primary key record melalui parameter GET. URL m
 Berdasarkan hasil pengujian, ID valid 1 tidak menghasilkan pesan kesalahan validasi. Sementara itu, nilai abc dan 0 ditolak dan aplikasi menampilkan pesan ID data tidak valid.
 **Status pengujian:** [Berhasil]
 **Catatan kendala:** [Tidak ada.]
+
+## F.7 Pengujian Pengambilan Satu Record Menggunakan MySQLi Prepared Statement
+### 1. Kueri SELECT
+Kueri yang digunakan untuk mengambil satu record berdasarkan primary key:
+```sql
+SELECT * FROM tbl_kontak_2611500010 WHERE id = 1
+```
+### 2. Penggunaan MySQLi Prepared Statement
+- `mysqli_prepare()`: menyiapkan statement SELECT.
+- `mysqli_stmt_bind_param()`: mengikat parameter ID menggunakan tipe `i` (integer).
+- `mysqli_stmt_execute()`: menjalankan statement.
+- `mysqli_stmt_get_result()`: mengambil hasil kueri.
+- `mysqli_fetch_assoc()`: mengambil satu record dalam bentuk larik asosiatif.
+- `mysqli_free_result()`: melepaskan hasil kueri.
+- `mysqli_stmt_close()`: menutup statement.
+### 3. Penanganan Kondisi
+| Kondisi | Pesan aplikasi |
+| ------------------------- | ---------------------------------------- |
+| Persiapan statement gagal | Kueri pengambilan data gagal disiapkan. |
+| Eksekusi kueri gagal | Kueri pengambilan data gagal dijalankan. |
+| Hasil kueri gagal dibaca | Hasil pengambilan data gagal dibaca. |
+| Record tidak ditemukan | Data dengan ID tersebut tidak ditemukan. |
+| Record ditemukan | Data berhasil ditemukan. |
+### 4. Hasil Pengujian
+| ID yang Diuji | Kondisi Record | Pesan Aktual | Hasil |
+| ------------- | --------------------- | ---------------------------- | --------------------- |
+| 1 | Record tersedia | [Data berhasil ditemukan ] | [Sesuai] |
+| 10 | Record tidak tersedia | [Data dengan ID tersebut tidak ditemukan.] | [Sesuai] |
+### 5. Catatan Hasil Pengujian
+Aplikasi berhasil mengambil satu record berdasarkan primary key menggunakan MySQLi prepared statement. Record dengan ID 1 berhasil ditemukan dan menampilkan pesan "Data berhasil ditemukan.". Sementara itu, ID 10 tidak ditemukan dan menampilkan pesan "Data dengan ID tersebut tidak ditemukan.".
+**Status pengujian:** [Berhasil]
+**Catatan kendala:** [Tidak ada.]
+
+## G.1 Penentuan Sumber Nilai Formulir
+
+**Variabel yang digunakan:**
+
+| Variabel | Fungsi |
+| --- | --- |
+| `$modeEdit` | Menentukan apakah URL memuat parameter `id` |
+| `$recordDitemukan` | Menentukan apakah record berhasil diperoleh melalui SELECT |
+| `$nilaiForm` | Menentukan sumber nilai awal formulir |
+| `$oldInput` | Mempertahankan masukan sebelumnya pada formulir tambah |
+
+**Hasil pemeriksaan kode:**
+
+- Kode pengambilan `$oldInput` dari session: Tetap tersedia
+- Deklarasi `$modeEdit`: Sesuai
+- Deklarasi `$recordDitemukan`: Sesuai
+- Penentuan `$nilaiForm`: Sesuai
+
+**Catatan hasil pemeriksaan:**
+
+Kode penentuan sumber nilai formulir telah ditambahkan setelah proses pengambilan data session. Pada mode edit, `$nilaiForm` menggunakan `$dataEdit` jika record ditemukan. Pada kondisi lainnya, `$nilaiForm` menggunakan `$oldInput`.
+
+**Status pemeriksaan:** Sesuai
+
+**Catatan kendala:**
+
+Tidak ada.
