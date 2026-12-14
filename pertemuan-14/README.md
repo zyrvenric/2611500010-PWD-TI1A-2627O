@@ -37,3 +37,29 @@ P14.
 Aplikasi P13 berhasil dijalankan melalui Laragon. Tampilan profil dan navigasi dapat diakses dengan baik. Daftar data kontak berhasil ditampilkan melalui fitur READ. Formulir edit berhasil menampilkan data sesuai record yang dipilih. Formulir tambah juga dapat digunakan.
 **Status pemeriksaan:** Berhasil
 **Catatan kendala:** Tidak ada.
+
+## B.2 Pemeriksaan Struktur Direktori dan Lingkungan Pengembangan
+**Lokasi direktori proyek:**
+http://localhost/pwd/2627o/ti1a/2611500010-PWD-TI1A-2627O/pertemuan-14/
+**Hasil pemeriksaan struktur direktori:**
+- `index.php`: [Tersedia]
+- `fungsi.php`: [Tersedia]
+- `koneksi.php`: [Tersedia]
+- `script.js`: [Tersedia]
+- `style.css`: [Tersedia]
+- `README.md`: [Tersedia]
+- `database p13.sql`: [Tersedia]
+- Direktori `img/` dan berkas `foto - profil.jpg`: [Tersedia]
+**Hasil pemeriksaan layanan:**
+- Apache: [Berjalan]
+- MySQL: [Berjalan]
+**Alamat aplikasi P14:**
+http://localhost/pwd/2627o/ti1a/2611500010-PWD-TI1A-2627O/pertemuan-14/
+**Hasil pengujian aplikasi:**
+- Halaman utama: [Dapat diakses]
+- Tampilan profil dan navigasi: [Sesuai]
+- Penyajian data kontak: [Data berhasil ditampilkan]
+**Catatan hasil pemeriksaan:**
+[Direktori pertemuan-14/ telah berhasil disiapkan sebagai lingkungan pengembangan untuk praktikum P14. Berkas utama dan seluruh berkas pendukung tersedia sesuai struktur direktori yang ditentukan. Direktori img/ beserta berkas foto profil juga tersedia.]
+**Status pemeriksaan:** [Berhasil]
+**Catatan kendala:** ["Tidak ada".]
