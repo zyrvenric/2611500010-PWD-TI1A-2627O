@@ -63,3 +63,22 @@ http://localhost/pwd/2627o/ti1a/2611500010-PWD-TI1A-2627O/pertemuan-14/
 [Direktori pertemuan-14/ telah berhasil disiapkan sebagai lingkungan pengembangan untuk praktikum P14. Berkas utama dan seluruh berkas pendukung tersedia sesuai struktur direktori yang ditentukan. Direktori img/ beserta berkas foto profil juga tersedia.]
 **Status pemeriksaan:** [Berhasil]
 **Catatan kendala:** ["Tidak ada".]
+
+## B.3 Pemeriksaan Basis Data dan Tabel Kontak
+- Nama basis data: `db_pwd_nim`
+- Nama tabel: `tbl_kontak_nim`
+- Atribut primary key: `id`
+- Tipe data `id`: `INT`
+- `AUTO_INCREMENT`: [Ya]
+- Jumlah record saat pemeriksaan: [3]
+- Record yang tersedia untuk pengujian: [3]
+**Hasil pemeriksaan:**
+- Basis data tersedia: [Ya]
+- Tabel kontak tersedia: [Ya]
+- Struktur atribut sesuai: [Ya]
+- Primary key dan `AUTO_INCREMENT` sesuai: [Ya]
+- Record kontak tersedia : [Ya]
+**Catatan hasil pemeriksaan:**
+[Berdasarkan pemeriksaan pada tab Structure, tabel memiliki atribut id, nama, email, semester, tanggal, jenis_pesan, minat, prodi, dan pesan. Atribut id menggunakan tipe data INT, ditetapkan sebagai PRIMARY KEY, dan menggunakan AUTO_INCREMENT.]
+**Status pemeriksaan:** [Berhasil]
+**Catatan kendala:** [tidak ada]
