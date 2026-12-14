@@ -82,3 +82,20 @@ http://localhost/pwd/2627o/ti1a/2611500010-PWD-TI1A-2627O/pertemuan-14/
 [Berdasarkan pemeriksaan pada tab Structure, tabel memiliki atribut id, nama, email, semester, tanggal, jenis_pesan, minat, prodi, dan pesan. Atribut id menggunakan tipe data INT, ditetapkan sebagai PRIMARY KEY, dan menggunakan AUTO_INCREMENT.]
 **Status pemeriksaan:** [Berhasil]
 **Catatan kendala:** [tidak ada]
+
+## C. Pemahaman Alur Validasi dan Penyimpanan Perubahan Data
+Materi yang telah dipelajari:
+1. Alur UPDATE tahap kedua.
+2. Pengiriman data formulir edit menggunakan POST.
+3. Pemeriksaan metode permintaan dan aksi formulir.
+4. Validasi primary key sebelum UPDATE.
+5. Normalisasi dan validasi data masukan.
+6. Penyimpanan perubahan menggunakan MySQLi Prepared Statement.
+7. Pola Post - Redirect - Get (PRG) dan flash message.
+8. Pemertahanan nilai masukan menggunakan session.
+9. Verifikasi perubahan melalui operasi READ.
+**Hasil pemahaman:**
+[Proses UPDATE P14 dimulai dengan mengirim data formulir menggunakan POST, kemudian memeriksa ID dan memvalidasi data yang dimasukkan. Jika data valid, perubahan disimpan ke database menggunakan MySQLi Prepared Statement. Setelah itu, aplikasi melakukan redirect dan menampilkan pesan hasil. Terakhir, perubahan diperiksa kembali menggunakan READ untuk memastikan data berhasil diperbarui.]
+**Status pembelajaran:** [Selesai]
+**Perubahan kode:** Belum ada. Pembahasan bagian C berfokus pada pemahaman konsep dan alur
+pengembangan P14.
