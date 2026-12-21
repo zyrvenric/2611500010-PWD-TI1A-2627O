@@ -465,8 +465,7 @@ $teknologiWeb = ["HTML", "CSS", "JavaScript", "PHP", "MySQL"];
 
             <form id="contactForm" class="js-contact-form <?= $modeEdit ? 'form-edit' : 'form-tambah' ?>"
                 <?= !$modeEdit ? 'data-validation="contact"' : '' ?>
-                action="index.php" method="post" novalidate
-                <?= $modeEdit ? 'onsubmit="return false;"' : '' ?>>
+                action="index.php" method="post" novalidate>
 
                 <?php if ($statusValidasi !== ""): ?>
                     <p class="form-feedback-success" role="status">
