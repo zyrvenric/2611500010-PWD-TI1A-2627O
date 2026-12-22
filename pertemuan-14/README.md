@@ -380,3 +380,23 @@ Sumber nilai formulir disesuaikan menggunakan `$hasOldInput` agar masukan terakh
 **Status pemeriksaan:** Sesuai
 **Catatan kendala:** Tidak ada.
 
+## I.4 Pengujian Pemertahanan Nilai Formulir
+**Data record yang diuji:**
+- ID record: [Isi ID record]
+- Nama: [Isi nama record]
+**Hasil pengujian:**
+| Elemen formulir | Hasil tampilan |
+|---|---|
+| Nama | Sesuai |
+| Email | Sesuai |
+| Semester | Sesuai (menampilkan 0) |
+| Tanggal | Sesuai |
+| Radio jenis pesan | Sesuai |
+| Checkbox minat | Sesuai |
+| Select program studi | Sesuai |
+| Pesan | Sesuai |
+**Catatan hasil pengujian:**
+Pengujian berhasil. Ketika semester diisi 0, pesan validasi muncul dan semua nilai formulir tetap ditampilkan kembali dalam mode Edit.
+**Status pengujian:** Berhasil
+**Catatan kendala:** Tidak ada.
+
