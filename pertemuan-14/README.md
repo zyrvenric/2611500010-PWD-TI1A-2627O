@@ -172,3 +172,9 @@ Kode pemeriksaan aksi sudah ditambahkan di dalam blok POST sebelum pengambilan d
 Kode validasi primary key ditambahkan setelah pemeriksaan aksi formulir dan sebelum pemrosesan data formulir. Validasi hanya dijalankan untuk aksi `update` dengan batas minimum ID sebesar 1.
 **Status:** Selesai
 
+## E.4 Penanganan Aksi dan Primary Key Tidak Valid
+**Hasil pemeriksaan aktual:**
+Urutan pemeriksaan aksi formulir dan validasi primary key sudah diperiksa. Aksi formulir diperiksa terlebih dahulu, kemudian primary key divalidasi sebelum data formulir diproses.
+**Status:** Selesai
+**Catatan kendala:** Tidak ada.
+
