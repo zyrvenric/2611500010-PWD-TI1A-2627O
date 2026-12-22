@@ -400,3 +400,18 @@ Pengujian berhasil. Ketika semester diisi 0, pesan validasi muncul dan semua nil
 **Status pengujian:** Berhasil
 **Catatan kendala:** Tidak ada.
 
+## I.5 Pengujian Primary Key dan Record Tidak Ditemukan
+**Hasil pengujian primary key tidak valid:**
+- ID yang diuji: `abc`
+- Pesan kesalahan: Ditampilkan
+- Formulir: Diblokir
+**Hasil pengujian record tidak ditemukan:**
+- ID yang diuji: `999999`
+- Pesan kesalahan: Ditampilkan
+- Formulir edit: Tidak ditampilkan
+- Tombol Simpan Perubahan: Tidak ditampilkan
+**Catatan hasil pengujian:**
+Pengujian berhasil. ID tidak valid menampilkan pesan kesalahan dan formulir diblokir. ID yang tidak ditemukan juga menampilkan pesan kesalahan tanpa tombol Simpan Perubahan.
+**Status pengujian:** Berhasil
+**Catatan kendala:** Tidak ada.
+
