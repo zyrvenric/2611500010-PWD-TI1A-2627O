@@ -431,3 +431,18 @@ Pemisahan aksi formulir tambah dan edit sudah berjalan dengan benar. ID hanya di
 **Status pengujian:** Berhasil
 **Catatan kendala:** Tidak ada.
 
+## J.2 Memastikan Formulir Edit Berdasarkan Record
+**Hasil pemeriksaan record ditemukan:**
+- Data awal formulir: [Ditampilkan/Tidak ditampilkan]
+- Tombol Simpan Perubahan: [Ditampilkan/Tidak ditampilkan]
+- Tautan Batal: [Ditampilkan/Tidak ditampilkan]
+**Hasil pemeriksaan record tidak ditemukan:**
+- Pesan data tidak ditemukan: [Ditampilkan/Tidak ditampilkan]
+- Tombol pengiriman formulir: [Tidak ditampilkan/Masih ditampilkan]
+**Hasil pemeriksaan mode tambah:**
+- Tombol Kirim: [Ditampilkan/Tidak ditampilkan]
+- Tombol Batal: [Ditampilkan/Tidak ditampilkan]
+**Catatan hasil pengujian:**
+[Isi sesuai hasil pemeriksaan.]
+**Status:** [Selesai/Belum selesai]
+
