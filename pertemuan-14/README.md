@@ -200,3 +200,17 @@ Data teks dinormalisasi menggunakan `trim()`. Pilihan checkbox dibatasi hanya HT
 **Status:** Selesai
 **Catatan kendala:** Tidak ada.
 
+## F.3 Validasi Data Masukan
+Validasi sisi peladen dilakukan untuk memeriksa nama, email, semester, tanggal, jenis pesan, minat, program studi, dan pesan.
+**Hasil pemeriksaan aktual:**
+- Nama: Sesuai, 3 sampai 50 karakter.
+- Email: Sesuai, menggunakan validasi format email.
+- Semester: Sesuai, angka 1 sampai 14.
+- Tanggal: Sesuai, memeriksa format dan tanggal kalender.
+- Jenis pesan: Sesuai, hanya pertanyaan atau saran.
+- Minat: Sesuai, minimal satu pilihan HTML atau CSS.
+- Program studi: Sesuai, hanya SI atau TI.
+- Pesan: Sesuai, wajib diisi dan maksimal 300 karakter.
+**Status:** Selesai
+**Catatan kendala:** Tidak ada.
+
