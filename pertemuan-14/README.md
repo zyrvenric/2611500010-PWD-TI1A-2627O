@@ -259,3 +259,14 @@ Kueri UPDATE disiapkan menggunakan fungsi `mysqli_prepare()` dengan koneksi data
 **Status:** Selesai
 **Catatan kendala:** Tidak ada.
 
+## G.4 Pengikatan Parameter UPDATE
+- Fungsi: `mysqli_stmt_bind_param()`
+- Statement: `$stmtUpdate`
+- String tipe: `ssisssssi`
+- Jumlah parameter: 9
+- Primary key: `$idUpdate`
+**Hasil pemeriksaan aktual:**
+Parameter berhasil disusun untuk mengisi sembilan placeholder pada kueri UPDATE sesuai urutan variabel.
+**Status:** Selesai
+**Catatan kendala:** Tidak ada.
+
