@@ -230,3 +230,11 @@ Data formulir disimpan ke dalam array `$oldInput` agar nilai yang sudah dimasukk
 Pesan kesalahan dan data formulir disimpan ke session jika validasi gagal. Jika validasi berhasil, proses penyimpanan data dijalankan.
 **Catatan kendala:** Tidak ada.
 
+## G.1 Memeriksa Keberadaan Record Berdasarkan Primary Key
+- **Berkas:** `index.php`
+- **Tabel:** `tbl_kontak_611500010`
+- **Status:** Selesai
+**Hasil pemeriksaan aktual:**
+Pemeriksaan ID dilakukan menggunakan MySQLi Prepared Statement untuk memastikan data yang akan diubah tersedia di database.
+**Catatan kendala:** Belum ada.
+
