@@ -281,3 +281,13 @@ Kueri UPDATE dijalankan setelah parameter diikat. Hasil eksekusi diperiksa untuk
 **Status:** Selesai
 **Catatan kendala:** Belum dilakukan pengujian.
 
+## G.6 Menangani Hasil dan Kegagalan Proses UPDATE
+- Fungsi: `mysqli_prepare()`
+- Kondisi kegagalan: `if ($stmtUpdate)` bernilai false.
+- Pesan kesalahan: `$_SESSION["form_errors"]`
+- Menyimpan input sebelumnya: `$_SESSION["old_input"]`
+**Hasil pemeriksaan aktual:**
+Jika statement UPDATE gagal disiapkan, aplikasi menampilkan pesan kesalahan dan menyimpan kembali nilai masukan sebelumnya.
+**Status:** Selesai
+**Catatan kendala:** Belum dilakukan pengujian.
+
