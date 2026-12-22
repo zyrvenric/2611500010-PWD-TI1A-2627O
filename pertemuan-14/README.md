@@ -458,17 +458,16 @@ Pemisahan aksi formulir tambah dan edit sudah berjalan dengan benar. ID hanya di
 
 ## J.4 Memverifikasi Hasil UPDATE melalui READ
 **Data record yang diuji:**
-- ID record: [Isi ID record]
-- Nama sebelum UPDATE: [Isi nama awal]
-- Nama setelah UPDATE: [Isi nama hasil perubahan]
+- ID record: `1`
+- Nama sebelum UPDATE: `Ricky Hanserico`
+- Nama setelah UPDATE: `Ricky Hanserico update`
 **Hasil pengujian:**
-- Proses UPDATE: [Berhasil/Belum berhasil]
-- Pesan keberhasilan: [Ditampilkan/Tidak ditampilkan]
-- Data terbaru pada READ: [Ditampilkan/Tidak ditampilkan]
-- Kesesuaian data hasil READ: [Sesuai/Tidak sesuai]
+- Proses UPDATE: Berhasil
+- Pesan keberhasilan: Ditampilkan
+- Data terbaru pada READ: Ditampilkan
+- Kesesuaian data hasil READ: Sesuai
 **Catatan hasil pengujian:**
-[Tuliskan hasil aktual dan atribut yang berhasil diperbarui.]
-**Status:** [Berhasil/Belum berhasil]
-**Catatan kendala:**
-[Tuliskan kendala yang ditemukan atau "Tidak ada".]
+Proses UPDATE berhasil. Nama berhasil diubah menjadi Ricky Hanserico update dan hasil perubahan tampil kembali pada daftar data kontak.
+**Status:** Berhasil
+**Catatan kendala:** Tidak ada.
 
