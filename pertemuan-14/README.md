@@ -214,3 +214,11 @@ Validasi sisi peladen dilakukan untuk memeriksa nama, email, semester, tanggal, 
 **Status:** Selesai
 **Catatan kendala:** Tidak ada.
 
+## F.4 Menyusun Nilai Masukan untuk Proses UPDATE
+- **Berkas:** `index.php`
+- **Variabel:** `$oldInput`
+- **Status:** Selesai
+**Hasil pemeriksaan aktual:**
+Data formulir disimpan ke dalam array `$oldInput` agar nilai yang sudah dimasukkan dapat digunakan kembali jika validasi gagal.
+**Catatan kendala:** Tidak ada.
+
