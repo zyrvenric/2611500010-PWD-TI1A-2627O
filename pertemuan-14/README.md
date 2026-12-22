@@ -348,3 +348,14 @@ Jika UPDATE gagal, pengguna kembali ke formulir edit dengan ID yang sama. Jika b
 **Status:** Selesai.
 **Catatan kendala:** Tidak ada.
 
+## I.1 Penyimpanan Nilai Masukan ke Session
+**Hasil pemeriksaan kode:**
+- Validasi gagal: Tersedia
+- Record tidak ditemukan: Tersedia
+- Kueri UPDATE gagal disiapkan: Tersedia
+- Eksekusi UPDATE gagal: Tersedia
+**Catatan hasil pemeriksaan:**
+Nilai masukan disimpan ke dalam session ketika validasi atau proses UPDATE gagal agar data formulir tetap tersedia.
+**Status pemeriksaan:** Sesuai
+**Catatan kendala:** Tidak ada.
+
