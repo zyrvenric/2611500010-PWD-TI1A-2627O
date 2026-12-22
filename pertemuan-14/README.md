@@ -178,3 +178,15 @@ Urutan pemeriksaan aksi formulir dan validasi primary key sudah diperiksa. Aksi 
 **Status:** Selesai
 **Catatan kendala:** Tidak ada.
 
+## F.1 Pengambilan Data Masukan Formulir
+- Berkas: `index.php`
+- Sumber data: `$_POST`
+- Data teks: nama, email, semester, tanggal, jenis pesan, program studi, dan pesan.
+- Data checkbox: `minat`
+- Pemeriksaan tipe data: `is_string()` dan `is_array()`
+- Pembatasan pilihan checkbox: `HTML` dan `CSS`
+**Hasil pemeriksaan aktual:**
+Data formulir diambil menggunakan `$_POST`. Data teks diperiksa menggunakan `is_string()` dan `trim()`. Data checkbox diperiksa menggunakan `is_array()` dan hanya menerima pilihan HTML dan CSS.
+**Status:** Selesai
+**Catatan kendala:** Tidak ada.
+
