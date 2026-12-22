@@ -99,3 +99,28 @@ Materi yang telah dipelajari:
 **Status pembelajaran:** [Selesai]
 **Perubahan kode:** Belum ada. Pembahasan bagian C berfokus pada pemahaman konsep dan alur
 pengembangan P14.
+
+## D.2 Mengaktifkan Pengiriman Formulir Edit
+- Berkas: `index.php`
+- Lokasi perubahan: Elemen pembuka `#contactForm`
+- Metode pengiriman: `POST`
+- Atribut `onsubmit="return false;"`: [Sudah dihapus/Belum dihapus]
+**Hasil pemeriksaan aktual:**
+[Atribut onsubmit="return false;" sudah dihapus dari elemen pembuka formulir #contactForm. Formulir edit sekarang dapat mengirim data menggunakan metode POST.]
+**Status:** [Selesai]
+**Catatan:** Pengiriman formulir telah diaktifkan. Informasi aksi dan primary key akan ditambahkan
+pada tahap berikutnya.
+
+## D.3 Menambahkan Aksi Formulir dan Primary Key
+- Berkas: `index.php`
+- Lokasi penambahan: Setelah elemen pembuka `<form>` dan sebelum `form-feedback`.
+- Input tersembunyi `aksi`: Sudah ditambahkan
+- Input tersembunyi `id` pada mode edit: Sudah ditambahkan
+**Hasil pemeriksaan formulir edit:**
+- Nilai `aksi`: `update`
+- Nilai `id`: [Isi ID record yang diperiksa]
+**Hasil pemeriksaan formulir tambah:**
+- Nilai `aksi`: `tambah`
+**Status:** Selesai
+**Catatan kendala:** Tidak ada.
+
