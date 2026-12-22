@@ -302,3 +302,15 @@ Formulir menggunakan POST, kemudian PHP memproses data dan mengarahkan kembali k
 **Status:** Selesai
 **Catatan kendala:** Tidak ada.
 
+## H.2 Penentuan Tujuan Redirect
+- Variabel pemeriksaan: `$updateGagal`
+- Kondisi: Aksi `update` dan terdapat pesan kesalahan.
+- Tujuan ketika UPDATE gagal: `index.php?id={id}#contact`
+- Tujuan ketika UPDATE berhasil: `index.php#contact`
+- Fungsi redirect: `header()`
+- Penghentian pemrosesan: `exit`
+**Hasil pemeriksaan aktual:**
+Tujuan redirect dibedakan berdasarkan hasil UPDATE. Jika gagal, halaman kembali ke formulir edit dengan ID yang sama. Jika berhasil, halaman kembali ke bagian kontak.
+**Status:** Selesai
+**Catatan kendala:** Belum dilakukan pengujian.
+
