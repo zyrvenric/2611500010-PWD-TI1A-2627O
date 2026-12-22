@@ -324,3 +324,16 @@ Tujuan redirect dibedakan berdasarkan hasil UPDATE. Jika gagal, halaman kembali 
 Jika UPDATE gagal, pengguna kembali ke formulir edit dengan ID yang sama. Jika berhasil, pengguna kembali ke halaman utama.
 **Status:** Selesai
 
+## H.4 Penampilan Flash Message
+- Variabel pesan kesalahan: `$errors`
+- Variabel pesan keberhasilan: `$statusValidasi`
+- Tampilan pesan kesalahan: `form-feedback-error`
+- Tampilan pesan keberhasilan: `form-feedback-success`
+- Fungsi penanganan keluaran: `bersihkan()`
+**Hasil pemeriksaan aktual:**
+- Pesan kesalahan ditampilkan jika terdapat kesalahan validasi.
+- Pesan keberhasilan ditampilkan jika proses berhasil.
+- Pesan diletakkan sebelum formulir Contact.
+- Pesan kesalahan memiliki prioritas dibanding pesan keberhasilan.
+**Status:** Selesai.
+
