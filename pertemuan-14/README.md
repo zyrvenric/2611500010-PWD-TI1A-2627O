@@ -249,3 +249,13 @@ Kueri UPDATE disusun untuk memperbarui delapan atribut data kontak berdasarkan p
 **Status:** Selesai
 **Catatan kendala:** Tidak ada.
 
+## G.3 Persiapan Kueri UPDATE
+- **Fungsi:** `mysqli_prepare()`
+- **Koneksi:** `$koneksi`
+- **Kueri:** `$sqlUpdate`
+- **Variabel statement:** `$stmtUpdate`
+**Hasil pemeriksaan aktual:**
+Kueri UPDATE disiapkan menggunakan fungsi `mysqli_prepare()` dengan koneksi database `$koneksi`.
+**Status:** Selesai
+**Catatan kendala:** Tidak ada.
+
