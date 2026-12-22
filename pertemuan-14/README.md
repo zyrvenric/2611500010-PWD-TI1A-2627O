@@ -270,3 +270,14 @@ Parameter berhasil disusun untuk mengisi sembilan placeholder pada kueri UPDATE 
 **Status:** Selesai
 **Catatan kendala:** Tidak ada.
 
+## G.5 Menjalankan Kueri UPDATE Menggunakan mysqli_stmt_execute()
+- Fungsi: `mysqli_stmt_execute()`
+- Statement: `$stmtUpdate`
+- Pesan berhasil: `$_SESSION["status_validasi"]`
+- Pesan gagal: `$_SESSION["form_errors"]`
+- Menutup statement: `mysqli_stmt_close()`
+**Hasil pemahaman:**
+Kueri UPDATE dijalankan setelah parameter diikat. Hasil eksekusi diperiksa untuk mengetahui apakah perubahan data berhasil atau gagal.
+**Status:** Selesai
+**Catatan kendala:** Belum dilakukan pengujian.
+
