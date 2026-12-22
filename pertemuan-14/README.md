@@ -446,3 +446,13 @@ Pemisahan aksi formulir tambah dan edit sudah berjalan dengan benar. ID hanya di
 [Isi sesuai hasil pemeriksaan.]
 **Status:** [Selesai/Belum selesai]
 
+## J.3 Menerapkan dan Menguji Kondisi Penampilan Formulir
+- Kondisi penampilan: `if (!$blokirForm)`
+- Pengujian kondisi normal: Formulir ditampilkan
+- Pengujian sementara `$blokirForm = true`: [Formulir disembunyikan/Tidak]
+- Setelah perintah sementara dihapus: [Formulir ditampilkan/Tidak]
+- Perintah pengujian sementara: Sudah dihapus
+**Catatan hasil pengujian:**
+[Tuliskan hasil pemeriksaan aktual.]
+**Status:** [Selesai/Belum selesai]
+
