@@ -370,3 +370,13 @@ Nilai masukan diambil dari session dan diperiksa menggunakan `$hasOldInput` sebe
 **Status pemeriksaan:** Sesuai
 **Catatan kendala:** Tidak ada.
 
+## I.3 menentuan Sumber Nilai Formulir
+**Hasil pemeriksaan kode:**
+- `$nilaiForm` menggunakan `$dataEdit` ketika record ditemukan dan tidak terdapat old input: Sesuai
+- `$nilaiForm` menggunakan `$oldInput` ketika old input tersedia: Sesuai
+- `$minatForm` menggunakan sumber nilai yang sesuai: Sesuai
+**Catatan hasil pemeriksaan:**
+Sumber nilai formulir disesuaikan menggunakan `$hasOldInput` agar masukan terakhir tetap ditampilkan ketika proses edit gagal.
+**Status pemeriksaan:** Sesuai
+**Catatan kendala:** Tidak ada.
+
