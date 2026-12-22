@@ -415,3 +415,19 @@ Pengujian berhasil. ID tidak valid menampilkan pesan kesalahan dan formulir dibl
 **Status pengujian:** Berhasil
 **Catatan kendala:** Tidak ada.
 
+## J.1 Memastikan Pemisahan Aksi Formulir
+**Hasil pemeriksaan mode tambah:**
+- Aksi formulir: `tambah`
+- Primary key ID: Tidak dikirim
+**Hasil pemeriksaan mode edit:**
+- Aksi formulir: `update`
+- Primary key ID: Ditampilkan sesuai data yang dipilih
+- Hasil: Berhasil
+**Hasil pemeriksaan record tidak ditemukan:**
+- Input aksi UPDATE: Tidak muncul
+- Input ID: Tidak muncul
+**Catatan hasil pemeriksaan:**
+Pemisahan aksi formulir tambah dan edit sudah berjalan dengan benar. ID hanya dikirim ketika data berhasil ditemukan.
+**Status pengujian:** Berhasil
+**Catatan kendala:** Tidak ada.
+
