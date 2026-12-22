@@ -238,3 +238,14 @@ Pesan kesalahan dan data formulir disimpan ke session jika validasi gagal. Jika 
 Pemeriksaan ID dilakukan menggunakan MySQLi Prepared Statement untuk memastikan data yang akan diubah tersedia di database.
 **Catatan kendala:** Belum ada.
 
+## G.2 Penyusunan Kueri UPDATE
+- **Nama tabel:** `tbl_kontak_611500010`
+- **Variabel kueri:** `$sqlUpdate`
+- **Jumlah atribut yang diperbarui:** 8
+- **Kondisi record:** `WHERE id = ?`
+- **Penggabungan pilihan minat:** `implode(", ", $minatValid)`
+**Hasil pemeriksaan aktual:**
+Kueri UPDATE disusun untuk memperbarui delapan atribut data kontak berdasarkan primary key `id`.
+**Status:** Selesai
+**Catatan kendala:** Tidak ada.
+
