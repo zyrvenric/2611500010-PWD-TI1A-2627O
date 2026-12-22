@@ -359,3 +359,14 @@ Nilai masukan disimpan ke dalam session ketika validasi atau proses UPDATE gagal
 **Status pemeriksaan:** Sesuai
 **Catatan kendala:** Tidak ada.
 
+## I.2 Pengambilan Nilai Masukan dari Session
+**Hasil pemeriksaan kode:**
+- Pengambilan `$oldInput`: Sesuai
+- Deklarasi `$hasOldInput`: Sesuai
+- Penghapusan `$_SESSION["old_input"]`: Sesuai
+- Urutan penempatan kode: Sesuai
+**Catatan hasil pemeriksaan:**
+Nilai masukan diambil dari session dan diperiksa menggunakan `$hasOldInput` sebelum session dihapus.
+**Status pemeriksaan:** Sesuai
+**Catatan kendala:** Tidak ada.
+
