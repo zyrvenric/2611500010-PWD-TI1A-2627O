@@ -160,3 +160,15 @@ Kode pemeriksaan aksi sudah ditambahkan di dalam blok POST sebelum pengambilan d
 **Status:** Selesai
 **Catatan kendala:** Tidak ada.
 
+## E.3 Validasi Primary Key
+- Berkas: `index.php`
+- Variabel masukan: `$idInput`
+- Variabel hasil validasi: `$idUpdate`
+- Sumber nilai: `$_POST["id"]`
+- Fungsi validasi: `FILTER_VALIDATE_INT`
+- Batas minimum: `1`
+- Penanganan primary key tidak valid: Session, redirect, dan `exit`.
+**Hasil pemeriksaan aktual:**
+Kode validasi primary key ditambahkan setelah pemeriksaan aksi formulir dan sebelum pemrosesan data formulir. Validasi hanya dijalankan untuk aksi `update` dengan batas minimum ID sebesar 1.
+**Status:** Selesai
+
