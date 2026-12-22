@@ -222,3 +222,11 @@ Validasi sisi peladen dilakukan untuk memeriksa nama, email, semester, tanggal, 
 Data formulir disimpan ke dalam array `$oldInput` agar nilai yang sudah dimasukkan dapat digunakan kembali jika validasi gagal.
 **Catatan kendala:** Tidak ada.
 
+## F.5 Menyimpan Pesan Kesalahan dan Input Lama ke Session
+- **Berkas:** `index.php`
+- **Session:** `form_errors` dan `old_input`
+- **Status:** Selesai
+**Hasil pemeriksaan aktual:**
+Pesan kesalahan dan data formulir disimpan ke session jika validasi gagal. Jika validasi berhasil, proses penyimpanan data dijalankan.
+**Catatan kendala:** Tidak ada.
+
