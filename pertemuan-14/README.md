@@ -291,3 +291,14 @@ Jika statement UPDATE gagal disiapkan, aplikasi menampilkan pesan kesalahan dan 
 **Status:** Selesai
 **Catatan kendala:** Belum dilakukan pengujian.
 
+## H.1 Memahami Pola PRG
+- Metode pengiriman formulir: POST
+- Metode setelah redirect: GET
+- Fungsi redirect: `header()`
+- Penghentian pemrosesan: `exit`
+- Penyimpanan pesan sementara: Session
+**Hasil pemeriksaan aktual:**
+Formulir menggunakan POST, kemudian PHP memproses data dan mengarahkan kembali ke halaman menggunakan header(). Proses dihentikan dengan exit agar halaman dibuka kembali melalui GET.
+**Status:** Selesai
+**Catatan kendala:** Tidak ada.
+
