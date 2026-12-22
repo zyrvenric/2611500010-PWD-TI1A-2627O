@@ -337,3 +337,14 @@ Jika UPDATE gagal, pengguna kembali ke formulir edit dengan ID yang sama. Jika b
 - Pesan kesalahan memiliki prioritas dibanding pesan keberhasilan.
 **Status:** Selesai.
 
+## H.5 Pengelolaan Flash Message dan Session
+**Hasil pemeriksaan aktual:**
+- Pengambilan `form_errors`: Sesuai
+- Pengambilan `status_validasi`: Sesuai
+- Pengambilan `old_input`: Sesuai
+- Pemeriksaan `hasOldInput`: Belum tersedia (akan ditambahkan pada I.2)
+- Pengambilan `blokir_form`: Sesuai
+- Penghapusan session setelah diambil: Sesuai
+**Status:** Selesai.
+**Catatan kendala:** Tidak ada.
+
