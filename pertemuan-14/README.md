@@ -314,3 +314,13 @@ Tujuan redirect dibedakan berdasarkan hasil UPDATE. Jika gagal, halaman kembali 
 **Status:** Selesai
 **Catatan kendala:** Belum dilakukan pengujian.
 
+## H.3 Pemertahanan Konteks Edit
+**Hasil pemeriksaan kode:**
+- Kondisi kegagalan UPDATE: Sesuai
+- Primary key disertakan pada tujuan redirect ketika gagal: Ya
+- Tujuan redirect ketika gagal: `index.php?id={id}#contact`
+- Tujuan redirect ketika berhasil: `index.php#contact`
+**Catatan hasil pemeriksaan:**
+Jika UPDATE gagal, pengguna kembali ke formulir edit dengan ID yang sama. Jika berhasil, pengguna kembali ke halaman utama.
+**Status:** Selesai
+
