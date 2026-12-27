@@ -86,23 +86,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
     // P14: Memastikan aksi formulir sesuai dengan operasi yang diizinkan.
     // P15: menambahkan aksi hapus
-        if (!in_array($aksiForm, ["tambah", "update", "hapus"], true)) {
-            // P15: Memvalidasi primary key sebelum proses DELETE.
-                if ($aksiForm === "hapus") {
-                    $idInput = is_string($_POST["id"] ?? null) ? trim($_POST["id"]) : "";
-                    $idHapus = filter_var($idInput, FILTER_VALIDATE_INT, ["options" => ["min_range" => 1]]);
-
-                    if ($idHapus === false) {
-                         $_SESSION["form_errors"] = ["ID data tidak valid. Penghapusan tidak dapat dilakukan."];
-
-                        unset($_SESSION["status_validasi"], $_SESSION["old_input"]);
-                    } else {
-                        // Proses DELETE ditambahkan pada bagian E.
-                    }
-
-                    header("Location: index.php#contact");
-                    exit;
-                }
+    if (!in_array($aksiForm, ["tambah", "update", "hapus"], true)) {
         $_SESSION["form_errors"] = [
             "Aksi formulir tidak valid. Tidak ada perubahan data yang dilakukan."
         ];
@@ -111,6 +95,46 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         header("Location: index.php#contact");
         exit;
     }
+
+    // P15: Memvalidasi primary key sebelum proses DELETE.
+    if ($aksiForm === "hapus") {
+    $idInput = is_string($_POST["id"] ?? null) ? trim($_POST["id"]) : "";
+    $idHapus = filter_var($idInput, FILTER_VALIDATE_INT, ["options" => ["min_range" => 1]]);
+
+    if ($idHapus === false) {
+        $_SESSION["form_errors"] = ["ID data tidak valid. Penghapusan tidak dapat dilakukan."];
+
+        unset($_SESSION["status_validasi"], $_SESSION["old_input"]);
+    } else {
+        $sqlDelete = "DELETE FROM tbl_kontak_611500010 WHERE id = ?";
+        $stmtDelete = mysqli_prepare($koneksi, $sqlDelete);
+
+        if (!$stmtDelete) {
+            $_SESSION["form_errors"] = ["Kueri DELETE gagal disiapkan."];
+            unset($_SESSION["status_validasi"], $_SESSION["old_input"]);
+        } else {
+            mysqli_stmt_bind_param($stmtDelete, "i", $idHapus);
+
+            if (mysqli_stmt_execute($stmtDelete)) {
+                if (mysqli_stmt_affected_rows($stmtDelete) === 1) {
+                    $_SESSION["status_validasi"] = "Data berhasil dihapus.";
+                    unset($_SESSION["form_errors"], $_SESSION["old_input"]);
+                } else {
+                    $_SESSION["form_errors"] = ["Data tidak ditemukan atau tidak ada data yang dihapus."];
+                    unset($_SESSION["status_validasi"], $_SESSION["old_input"]);
+                }
+            } else {
+                $_SESSION["form_errors"] = ["Penghapusan data gagal dijalankan."];
+                unset($_SESSION["status_validasi"], $_SESSION["old_input"]);
+            }
+
+            mysqli_stmt_close($stmtDelete);
+        }
+    }
+
+    header("Location: index.php#contact");
+    exit;
+}
 
     // P14: Memvalidasi primary key sebelum proses UPDATE.
     if ($aksiForm === "update") {
@@ -680,7 +704,16 @@ $teknologiWeb = ["HTML", "CSS", "JavaScript", "PHP", "MySQL"];
                             <p><strong>Topik yang Diminati:</strong> <?= bersihkan($data["minat"]); ?></p>
                             <p><strong>Program Studi:</strong> <?= bersihkan($data["prodi"]); ?></p>
                             <p><strong>Pesan:</strong> <?= nl2br(bersihkan($data["pesan"])); ?></p>
-                            <p><a href="index.php?id=<?= bersihkan($data["id"]); ?>#contact">Edit</a></p>
+                            <div class="aksi-data">
+                                <a class="btn-edit" href="index.php?id=<?= bersihkan($data["id"]); ?>#contact">Edit</a>
+
+                                <form action="index.php" method="post"
+                                    onsubmit="return confirm('Apakah Anda yakin ingin menghapus data ini?');">
+                                    <input type="hidden" name="aksi" value="hapus" />
+                                    <input type="hidden" name="id" value="<?= bersihkan($data["id"]); ?>" />
+                                    <button class="btn-delete" type="submit">Delete</button>
+                                </form>
+                            </div>
                         </section>
                     <?php endforeach; ?>
                 <?php else: ?>

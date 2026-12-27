@@ -123,3 +123,13 @@ Basis data dan tabel kontak berhasil ditemukan. Struktur atribut sesuai, kolom `
 - Pengujian fungsional: Dilakukan pada tahap G.
 - Status: Pemeriksaan kode selesai.
 
+### G. Menambahkan Formulir DELETE
+- Berkas: `index.php` dan `style.css`.
+- Formulir: POST dengan nilai `aksi` dan `id`.
+- Konfirmasi: JavaScript `confirm()`.
+- Tampilan: Tombol Edit dan Delete pada setiap record.
+- Pengujian pembatalan penghapusan: Berhasil.
+- Pengujian penghapusan dan pesan flash: Berhasil.
+- Pemeriksaan data setelah halaman dimuat ulang: Berhasil.
+- Status: Selesai.
+
