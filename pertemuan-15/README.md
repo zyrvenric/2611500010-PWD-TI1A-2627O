@@ -104,7 +104,7 @@ Basis data dan tabel kontak berhasil ditemukan. Struktur atribut sesuai, kolom `
 - Status: Kode validasi telah ditambahkan.
 - Pengujian fungsional: Dilakukan pada tahap G.
 
-### E.1 Menjalankan Operasi DELETE
+### E. Menjalankan Operasi DELETE
 - Berkas: `index.php`
 - Kueri: `DELETE FROM tbl_kontak_611500010 WHERE id = ?`.
 - Pemrosesan: MySQLi Prepared Statement.
@@ -114,4 +114,12 @@ Basis data dan tabel kontak berhasil ditemukan. Struktur atribut sesuai, kolom `
 - Penutupan statement: `mysqli_stmt_close()`.
 - Pengujian fungsional: Dilakukan pada tahap G.
 - Status: Kode DELETE telah ditambahkan.
+
+### F. Menerapkan PRG dan Flash Message
+- Pengalihan: `index.php#contact` setelah pemrosesan DELETE.
+- Pola: Post-Redirect-Get (PRG).
+- Pesan: Keberhasilan dan kesalahan melalui session.
+- Penampilan pesan: Menggunakan mekanisme flash message P14.
+- Pengujian fungsional: Dilakukan pada tahap G.
+- Status: Pemeriksaan kode selesai.
 
