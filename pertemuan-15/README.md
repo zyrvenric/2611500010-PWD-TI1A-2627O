@@ -91,3 +91,9 @@ Basis data dan tabel kontak berhasil ditemukan. Struktur atribut sesuai, kolom `
 - Perubahan kode: Belum dilakukan pada tahap ini.
 - Status: Alur operasi DELETE telah dipahami.
 
+### D.1 Menambahkan Aksi DELETE
+- Berkas: `index.php`
+- Lokasi: Pemeriksaan daftar aksi formulir POST.
+- Aksi yang diizinkan: `tambah`, `update`, dan `hapus`.
+- Status: Selesai.
+
