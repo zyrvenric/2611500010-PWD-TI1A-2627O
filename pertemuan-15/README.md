@@ -63,3 +63,22 @@ http://localhost/pwd/2627o/ti1a/2611500010-PWD-TI1A-2627O/pertemuan-15/
 - Penyajian data kontak: Data berhasil ditampilkan
 **Catatan hasil pemeriksaan:** [tidak ada.]
 
+## B.3 Pemeriksaan Basis Data dan Tabel Kontak
+- Nama basis data: `db_pwd_611500010`
+- Nama tabel: `tbl_kontak_611500010`
+- Atribut primary key: `id`
+- Tipe data `id`: `INT`
+- `AUTO_INCREMENT`: Ya
+- Jumlah record saat pemeriksaan: Tersedia
+- Record yang tersedia untuk pengujian: Tersedia
+**Hasil pemeriksaan:**
+- Basis data tersedia: Ya
+- Tabel kontak tersedia: Ya
+- Struktur atribut sesuai: Ya
+- Primary key dan `AUTO_INCREMENT` sesuai: Ya
+- Record kontak tersedia: Ya
+**Catatan hasil pemeriksaan:**
+Basis data dan tabel kontak berhasil ditemukan. Struktur atribut sesuai, kolom `id` menggunakan PRIMARY KEY dan AUTO_INCREMENT, serta data kontak tersedia untuk pengujian operasi DELETE.
+**Status pemeriksaan:** Berhasil
+**Catatan kendala:** Tidak ada.
+
