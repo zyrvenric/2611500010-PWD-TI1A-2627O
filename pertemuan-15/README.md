@@ -28,3 +28,15 @@ CRUD.
 - Status: Ruang lingkup pengembangan telah dipahami.
 - Perubahan kode: Belum dilakukan pada tahap ini.
 
+## B.1 Pemeriksaan Artefak P14
+- Direktori sumber: `pertemuan - 14/`
+- Status aplikasi: Dapat dijalankan
+- Fitur READ: Data berhasil ditampilkan
+- Fitur CREATE: Berhasil
+- Fitur UPDATE: Berhasil
+- Fitur DELETE: Belum tersedia pada baseline P14.
+**Catatan hasil pemeriksaan:**
+Aplikasi P14 dapat dijalankan. Data kontak berhasil ditampilkan. Fitur CREATE berhasil menambahkan data dan fitur UPDATE berhasil menyimpan perubahan data berdasarkan primary key.
+**Status pemeriksaan:** Berhasil
+**Catatan kendala:** Tidak ada.
+
